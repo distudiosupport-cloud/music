@@ -1,0 +1,17 @@
+[package]
+name = "acoustics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Acoustic quantities and relations for scientific music theory."
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+
+[lints]
+workspace = true

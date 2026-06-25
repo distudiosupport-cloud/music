@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "cargo check workspace",
+            "type": "shell",
+            "command": "cargo check --workspace --all-targets --all-features",
+            "group": "build",
+            "problemMatcher": "$rustc"
+        },
+        {
+            "label": "cargo test workspace",
+            "type": "shell",
+            "command": "cargo test --workspace --all-targets --all-features",
+            "group": "test",
+            "problemMatcher": "$rustc"
+        },
+        {
+            "label": "cargo clippy workspace",
+            "type": "shell",
+            "command": "cargo clippy --workspace --all-targets --all-features -- -D warnings",
+            "group": "build",
+            "problemMatcher": "$rustc"
+        },
+        {
+            "label": "cargo fmt check",
+            "type": "shell",
+            "command": "cargo fmt --all -- --check",
+            "group": "build",
+            "problemMatcher": "$rustc"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+[package]
+name = "notation"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Notation-domain concepts for scientific music theory."
+version.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true
+
+[features]
+default = ["std"]
+std = []

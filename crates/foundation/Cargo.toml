@@ -1,0 +1,19 @@
+[package]
+name = "foundation"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Foundation primitives for rigorous scientific music theory crates."
+categories = ["mathematics", "multimedia::audio"]
+keywords = ["music", "theory", "math", "ratio", "validation"]
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+
+[lints]
+workspace = true

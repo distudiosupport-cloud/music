@@ -1,0 +1,13 @@
+# .cargo/config.toml
+
+[build]
+target-dir = "target"
+
+[term]
+color = "always"
+
+[alias]
+check-all = "check --workspace --all-targets --all-features"
+test-all = "test --workspace --all-targets --all-features"
+clippy-all = "clippy --workspace --all-targets --all-features -- -D warnings"
+fmt-check = "fmt --all -- --check"
